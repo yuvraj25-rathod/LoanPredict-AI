@@ -47,6 +47,7 @@ if page=="Home":
        st.rerun()
 
 if page=="Apply":
+    try:   
         st.title("Welcome to Apply Loan ICICI Bank !")
     
             
@@ -115,7 +116,10 @@ if page=="Apply":
         if st.button("About"):
                st.session_state.page = "About"
                st.rerun()
-
+    except ValueError:
+        st.header("Please enter only an integer.")
+        st.header("Please Fill the all blocks")
+    
 if page=="About":
     st.title("🏦 About ICICI Bank – LoanPredict AI!")
     st.markdown("""
